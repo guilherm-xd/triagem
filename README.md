@@ -60,18 +60,29 @@ Para testar, peça para alguém que não está nos seus contatos ligar duas veze
 
 ## Como Instalar
 
-Requisitos: celular com Android 10 ou superior (API 29) e o [Android Studio](https://developer.android.com/studio) no computador.
+### Instalação direta (recomendada)
+
+1. Acesse a página de [Releases](https://github.com/guilherm-xd/triagem/releases).
+2. Baixe o APK disponível na versão mais recente.
+3. Abra o arquivo no celular e autorize a instalação de aplicativos dessa origem, caso solicitado.
+4. Abra o Triagem e configure as permissões necessárias.
+
+### Executar pelo Android Studio
+
+**Requisitos:** Android 10 ou superior (API 29) e [Android Studio](https://developer.android.com/studio) instalado no computador.
+
+Clone o repositório:
 
 ```bash
 git clone https://github.com/guilherm-xd/triagem.git
 ```
 
-1. Abra a pasta `triagem` no Android Studio e espere o Gradle terminar de sincronizar.
-2. No celular, ative a **Depuração USB** em **Configurações > Opções do desenvolvedor**. Se a opção não aparecer, toque 7 vezes em **Número da versão** em **Sobre o telefone**.
-3. Conecte o celular ao computador com o cabo e permita a depuração quando ele perguntar.
+1. Abra a pasta `triagem` no Android Studio e aguarde a sincronização do Gradle.
+2. No celular, ative a **Depuração USB** em **Configurações > Opções do desenvolvedor**. Se a opção não aparecer, toque 7 vezes em **Número da versão**, em **Sobre o telefone**.
+3. Conecte o celular ao computador com o cabo e permita a depuração quando solicitado.
 4. Escolha o celular na barra superior do Android Studio e clique em **Run**.
 
-Para gerar um arquivo `.apk` e instalar sem cabo, use **Build > Build Bundle(s) / APK(s) > Build APK(s)**, envie o arquivo para o celular e abra por lá.
+Para gerar um arquivo `.apk`, utilize **Build > Build Bundle(s) / APK(s) > Build APK(s)**. O arquivo será gerado na pasta `app/build/outputs/apk/`.
 
 ---
 
